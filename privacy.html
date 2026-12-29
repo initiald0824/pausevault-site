@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — PauseVault</title>
+  <meta name="description" content="PauseVault Privacy Policy. 100% on-device offline iOS Screen Time app blocker using Apple FamilyControls opaque tokens. Zero data collection and zero cloud servers.">
+  <link rel="canonical" href="https://initiald0824.github.io/pausevault-site/privacy.html">
+  <style>
+    :root {
+      --ceramic: #F7F5F0;
+      --surface: #FFFEFC;
+      --ink: #151515;
+      --muted: #5F5B53;
+      --hairline: #DAD5CA;
+      --lava: #E05A2B;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      background: var(--ceramic);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; }
+    .wrap { max-width: 800px; margin: 0 auto; padding: 28px 22px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; padding-bottom: 20px; border-bottom: 1px solid var(--hairline); margin-bottom: 32px; flex-wrap: wrap; gap: 12px; }
+    .brand { font-weight: 800; letter-spacing: 0.16em; text-decoration: none; color: var(--ink); font-size: 14px; }
+    .nav a { color: var(--muted); text-decoration: none; margin-left: 16px; font-size: 14px; font-weight: 600; }
+    .nav a:hover { color: var(--lava); }
+    .card { background: var(--surface); border: 1px solid var(--hairline); border-radius: 18px; padding: 28px; }
+    h1 { margin: 0 0 8px; font-size: 32px; letter-spacing: -0.02em; }
+    .updated { color: var(--lava); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; margin-bottom: 22px; }
+    h2 { margin-top: 28px; margin-bottom: 10px; font-size: 19px; }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; }
+    a { color: var(--lava); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand mono" href="./">PAUSEVAULT</a>
+      <div class="nav">
+        <a href="./">Home</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+      </div>
+    </div>
+
+    <main class="card">
+      <h1>PauseVault Privacy Policy</h1>
+      <div class="updated mono">EFFECTIVE DATE: DECEMBER 29, 2026 · 100% ON-DEVICE PRIVACY</div>
+
+      <p>PauseVault is designed from the ground up as a strictly offline, on-device iOS utility. We believe your Screen Time habits, blocked application choices, and personal focus sessions belong exclusively on your iPhone.</p>
+
+      <h2>1. Zero Data Collection &amp; Zero Cloud Servers</h2>
+      <p>PauseVault does not operate user accounts, remote databases, advertising SDKs, behavioral analytics, or third-party crash trackers. We do not collect, transmit, rent, or sell any personal data, browsing history, or app usage statistics.</p>
+
+      <h2>2. Apple FamilyControls Opaque Tokens</h2>
+      <p>When you grant individual Screen Time authorization (<code>FamilyControls</code>) and pick apps, categories, or websites to seal, Apple generates privacy-preserving opaque tokens locally on your iPhone. PauseVault stores these encoded tokens solely inside your device's private App Group container (<code>group.com.matrixloom.pausevault</code>) so its three system extensions (DeviceActivityMonitor, ShieldConfiguration, and ShieldAction) can enforce locks offline. These tokens never leave your device and cannot be read by any external server.</p>
+
+      <h2>3. Local Storage &amp; User Control</h2>
+      <ul>
+        <li><strong>On-Device State:</strong> Active lock sessions, recurring schedules, Reclaimed Life Ledger totals, resisted urge counts, and custom shield text are saved exclusively in local Apple App Group <code>UserDefaults</code>.</li>
+        <li><strong>Immediate Deletion:</strong> You can permanently clear all local records at any time from <em>PauseVault &rarr; Settings &rarr; Erase All Local Data</em> (when Strict Vault is not actively locked) or by uninstalling the app from your iPhone.</li>
+      </ul>
+
+      <h2>4. In-App Purchases via Apple StoreKit 2</h2>
+      <p>Optional PauseVault Pro subscriptions and lifetime purchases are processed entirely by Apple through StoreKit 2. PauseVault does not receive or store your credit card number, billing address, or Apple Account credentials. Entitlement status is verified locally using Apple's signed StoreKit transactions.</p>
+
+      <h2>5. Contact &amp; Privacy Inquiries</h2>
+      <p>If you have any questions about this Privacy Policy or how PauseVault handles local Screen Time permissions, contact us at our sole official support email: <a href="mailto:jundai0824@gmail.com">jundai0824@gmail.com</a>.</p>
+    </main>
+  </div>
+</body>
+</html>

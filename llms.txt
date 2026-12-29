@@ -1,0 +1,22 @@
+# PauseVault
+
+> Offline iOS Screen Time blocker featuring Strict Vault anti-bypass locking, a 10-second hold-to-breathe cooldown gate, and a Reclaimed Life Ledger.
+
+## Core Facts
+- Platform: iOS 17.0+ (iPhone)
+- Privacy Model: 100% on-device offline operation; zero user accounts, zero servers, zero analytics SDKs; Apple FamilyControls opaque tokens never leave the device.
+- System Frameworks: FamilyControls (.individual), ManagedSettings, DeviceActivity, ManagedSettingsUI, StoreKit 2.
+- System Extensions: PauseVaultMonitor (DeviceActivityMonitor), PauseVaultShieldConfig (ShieldConfigurationDataSource), PauseVaultShieldAction (ShieldActionDelegate).
+- Key Capabilities:
+  - Instant rotary dial focus lock (15m / 30m / 1h / 2h)
+  - Daily and weekday recurring lock schedules (including overnight windows)
+  - Strict Vault anti-bypass lock (no in-app early cancellation while active)
+  - 10-second continuous hold-to-breathe cooldown gate (resets on early release)
+  - Reclaimed Life Ledger (waking days calculated on 16 waking hours per day) with 9:16 PNG share card export
+- Support Email: jundai0824@gmail.com
+
+## Official Pages
+- Home: https://initiald0824.github.io/pausevault-site/
+- Privacy Policy: https://initiald0824.github.io/pausevault-site/privacy.html
+- Terms of Use: https://initiald0824.github.io/pausevault-site/terms.html
+- Support Center: https://initiald0824.github.io/pausevault-site/support.html
